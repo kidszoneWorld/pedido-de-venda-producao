@@ -3500,21 +3500,21 @@ function validarTabelaPedido() {
             return false;
         }
 
-        // if (
-        //     dataMaiorQue6Meses(
-        //         data
-        //     )
-        // ) {
-        //     alert(
-        //         `A data da linha ${indice + 1} é superior a 6 meses.`
-        //     );
+        if (
+            dataMaiorQue6Meses(
+                data
+            )
+        ) {
+            alert(
+                `A data da linha ${indice + 1} é superior a 6 meses.`
+            );
 
-        //     tr.querySelector(
-        //         '.campo-data-nf'
-        //     )?.focus();
+            tr.querySelector(
+                '.campo-data-nf'
+            )?.focus();
 
-        //     return false;
-        // }
+            return false;
+        }
 
         if (!codigo) {
             alert(
