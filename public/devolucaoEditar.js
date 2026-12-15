@@ -1223,14 +1223,14 @@ function validarTabelaPedido() {
             return false;
         }
 
-        if (!data || !dataDentroDoLimite180Dias(data)) {
-            alert(
-                `A data da NF na linha ${numeroLinha} deve estar entre ` +
-                `${obterDataLimite180DiasISO()} e ${obterDataBaseDevolucaoISO()}.`
-            );
-            tr.querySelector('.campo-data-nf')?.focus();
-            return false;
-        }
+        // if (!data || !dataDentroDoLimite180Dias(data)) {
+        //     alert(
+        //         `A data da NF na linha ${numeroLinha} deve estar entre ` +
+        //         `${obterDataLimite180DiasISO()} e ${obterDataBaseDevolucaoISO()}.`
+        //     );
+        //     tr.querySelector('.campo-data-nf')?.focus();
+        //     return false;
+        // }
 
         if (!lote) {
             alert(`Preencha o lote na linha ${numeroLinha}.`);
