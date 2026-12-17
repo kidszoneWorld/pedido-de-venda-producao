@@ -13,8 +13,8 @@
       "permanent": true
     },
     {
-      "source": "/login2",
-      "destination": "https://pedidos.kidszoneworld.com.br/login2",
+      "source": "/login",
+      "destination": "https://pedidos.kidszoneworld.com.br/login",
       "permanent": true
     }
   ]
