@@ -220,11 +220,11 @@ async function aplicarRestricaoRepresentante(){
 
         if(
             response.redirected &&
-            response.url.includes('/login2')
+            response.url.includes('/login')
         ){
 
             window.location.replace(
-                '/login2'
+                '/login'
             );
 
             return false;
@@ -234,7 +234,7 @@ async function aplicarRestricaoRepresentante(){
         if(response.status === 401){
 
             window.location.replace(
-                '/login2'
+                '/login'
             );
 
             return false;
@@ -278,7 +278,7 @@ async function aplicarRestricaoRepresentante(){
         if(!autenticado){
 
             window.location.replace(
-                '/login2'
+                '/login'
             );
 
             return false;
