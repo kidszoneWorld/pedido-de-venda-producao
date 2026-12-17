@@ -9,14 +9,13 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://teste-pedidos.kidszoneworld.com.br/",
+      "destination": "https://pedidos.kidszoneworld.com.br/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "destination": "https://teste-pedidos.kidszoneworld.com.br/:path*",
+      "destination": "https://pedidos.kidszoneworld.com.br/:path*",
       "permanent": true
     }
   ]
-
 }
